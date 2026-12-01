@@ -57,7 +57,7 @@ CLASS_NAMES = [
 # ==================================================
 
 st.set_page_config(
-    page_title="PlantGuard AI | Dashboard",
+    page_title="LPU AGRO | Dashboard",
     page_icon="🌿",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -1305,7 +1305,7 @@ def topbar(icon, title, subtitle, history):
                 st.markdown(
                     """
                     <div style="font-family:'Poppins',sans-serif; font-weight:700; font-size:15px; color:var(--heading); margin-bottom:8px; padding-top:2px;">
-                        🌿 PlantGuard Navigation
+                        🌿 LPU AGRO Navigation
                     </div>
                     """,
                     unsafe_allow_html=True
@@ -1387,7 +1387,7 @@ with st.sidebar:
         """
         <div class="sidebar-brand">
             <div class="leaf-mark">🌿</div>
-            <div class="brand-name">PlantGuard AI</div>
+            <div class="brand-name">LPU AGRO</div>
             <div class="brand-tag">Precision plant diagnostics</div>
         </div>
         """,
